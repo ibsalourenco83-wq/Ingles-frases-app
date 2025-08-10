@@ -1,0 +1,797 @@
+[
+  {
+    "id": 1,
+    "english": "Good morning!",
+    "portuguese": "Bom dia!"
+  },
+  {
+    "id": 2,
+    "english": "Good afternoon!",
+    "portuguese": "Boa tarde!"
+  },
+  {
+    "id": 3,
+    "english": "Good evening!",
+    "portuguese": "Boa noite!"
+  },
+  {
+    "id": 4,
+    "english": "Good night!",
+    "portuguese": "Boa noite!"
+  },
+  {
+    "id": 5,
+    "english": "How are you?",
+    "portuguese": "Como você está?"
+  },
+  {
+    "id": 6,
+    "english": "I'm fine, thank you.",
+    "portuguese": "Estou bem, obrigado(a)."
+  },
+  {
+    "id": 7,
+    "english": "What's your name?",
+    "portuguese": "Qual é o seu nome?"
+  },
+  {
+    "id": 8,
+    "english": "My name is ___",
+    "portuguese": "Meu nome é ___"
+  },
+  {
+    "id": 9,
+    "english": "Nice to meet you.",
+    "portuguese": "Prazer em conhecê-lo(a)."
+  },
+  {
+    "id": 10,
+    "english": "Where are you from?",
+    "portuguese": "De onde você é?"
+  },
+  {
+    "id": 11,
+    "english": "I'm from Brazil.",
+    "portuguese": "Sou do Brasil."
+  },
+  {
+    "id": 12,
+    "english": "I live in Portugal.",
+    "portuguese": "Eu moro em Portugal."
+  },
+  {
+    "id": 13,
+    "english": "How old are you?",
+    "portuguese": "Quantos anos você tem?"
+  },
+  {
+    "id": 14,
+    "english": "I am 41 years old.",
+    "portuguese": "Tenho 41 anos."
+  },
+  {
+    "id": 15,
+    "english": "Please.",
+    "portuguese": "Por favor."
+  },
+  {
+    "id": 16,
+    "english": "Thank you.",
+    "portuguese": "Obrigado(a)."
+  },
+  {
+    "id": 17,
+    "english": "You're welcome.",
+    "portuguese": "De nada."
+  },
+  {
+    "id": 18,
+    "english": "Excuse me.",
+    "portuguese": "Com licença."
+  },
+  {
+    "id": 19,
+    "english": "I'm sorry.",
+    "portuguese": "Desculpa."
+  },
+  {
+    "id": 20,
+    "english": "No problem.",
+    "portuguese": "Sem problema."
+  },
+  {
+    "id": 21,
+    "english": "See you later.",
+    "portuguese": "Até mais."
+  },
+  {
+    "id": 22,
+    "english": "See you tomorrow.",
+    "portuguese": "Até amanhã."
+  },
+  {
+    "id": 23,
+    "english": "Have a nice day!",
+    "portuguese": "Tenha um bom dia!"
+  },
+  {
+    "id": 24,
+    "english": "Good luck!",
+    "portuguese": "Boa sorte!"
+  },
+  {
+    "id": 25,
+    "english": "I don't understand.",
+    "portuguese": "Eu não entendo."
+  },
+  {
+    "id": 26,
+    "english": "Can you repeat, please?",
+    "portuguese": "Pode repetir, por favor?"
+  },
+  {
+    "id": 27,
+    "english": "Can you speak slowly?",
+    "portuguese": "Você pode falar devagar?"
+  },
+  {
+    "id": 28,
+    "english": "What does this mean?",
+    "portuguese": "O que isso significa?"
+  },
+  {
+    "id": 29,
+    "english": "How do you say ___ in English?",
+    "portuguese": "Como se diz ___ em inglês?"
+  },
+  {
+    "id": 30,
+    "english": "I need help.",
+    "portuguese": "Eu preciso de ajuda."
+  },
+  {
+    "id": 31,
+    "english": "One moment, please.",
+    "portuguese": "Um momento, por favor."
+  },
+  {
+    "id": 32,
+    "english": "Where is the bathroom?",
+    "portuguese": "Onde é o banheiro?"
+  },
+  {
+    "id": 33,
+    "english": "How much is this?",
+    "portuguese": "Quanto custa isso?"
+  },
+  {
+    "id": 34,
+    "english": "Do you accept card?",
+    "portuguese": "Aceita cartão?"
+  },
+  {
+    "id": 35,
+    "english": "I would like this one.",
+    "portuguese": "Eu gostaria deste(a)."
+  },
+  {
+    "id": 36,
+    "english": "Can I try it on?",
+    "portuguese": "Posso experimentar?"
+  },
+  {
+    "id": 37,
+    "english": "It doesn't fit.",
+    "portuguese": "Não serve."
+  },
+  {
+    "id": 38,
+    "english": "It's too expensive.",
+    "portuguese": "É muito caro."
+  },
+  {
+    "id": 39,
+    "english": "Can you give me a discount?",
+    "portuguese": "Pode me dar um desconto?"
+  },
+  {
+    "id": 40,
+    "english": "What time is it?",
+    "portuguese": "Que horas são?"
+  },
+  {
+    "id": 41,
+    "english": "Today.",
+    "portuguese": "Hoje."
+  },
+  {
+    "id": 42,
+    "english": "Yesterday.",
+    "portuguese": "Ontem."
+  },
+  {
+    "id": 43,
+    "english": "Tomorrow.",
+    "portuguese": "Amanhã."
+  },
+  {
+    "id": 44,
+    "english": "This morning.",
+    "portuguese": "Hoje de manhã."
+  },
+  {
+    "id": 45,
+    "english": "This afternoon.",
+    "portuguese": "Esta tarde."
+  },
+  {
+    "id": 46,
+    "english": "Tonight.",
+    "portuguese": "Hoje à noite."
+  },
+  {
+    "id": 47,
+    "english": "Every day.",
+    "portuguese": "Todos os dias."
+  },
+  {
+    "id": 48,
+    "english": "Usually.",
+    "portuguese": "Geralmente."
+  },
+  {
+    "id": 49,
+    "english": "Sometimes.",
+    "portuguese": "Às vezes."
+  },
+  {
+    "id": 50,
+    "english": "Never.",
+    "portuguese": "Nunca."
+  },
+  {
+    "id": 51,
+    "english": "Always.",
+    "portuguese": "Sempre."
+  },
+  {
+    "id": 52,
+    "english": "I like it.",
+    "portuguese": "Eu gosto."
+  },
+  {
+    "id": 53,
+    "english": "I don't like it.",
+    "portuguese": "Eu não gosto."
+  },
+  {
+    "id": 54,
+    "english": "I love it!",
+    "portuguese": "Eu amo!"
+  },
+  {
+    "id": 55,
+    "english": "I hate it.",
+    "portuguese": "Eu odeio."
+  },
+  {
+    "id": 56,
+    "english": "It's OK.",
+    "portuguese": "Está ok."
+  },
+  {
+    "id": 57,
+    "english": "It's great!",
+    "portuguese": "É ótimo!"
+  },
+  {
+    "id": 58,
+    "english": "It's interesting.",
+    "portuguese": "É interessante."
+  },
+  {
+    "id": 59,
+    "english": "I'm hungry.",
+    "portuguese": "Estou com fome."
+  },
+  {
+    "id": 60,
+    "english": "I'm thirsty.",
+    "portuguese": "Estou com sede."
+  },
+  {
+    "id": 61,
+    "english": "I'm tired.",
+    "portuguese": "Estou cansado(a)."
+  },
+  {
+    "id": 62,
+    "english": "I'm busy.",
+    "portuguese": "Estou ocupado(a)."
+  },
+  {
+    "id": 63,
+    "english": "I'm at work.",
+    "portuguese": "Estou no trabalho."
+  },
+  {
+    "id": 64,
+    "english": "I'm at home.",
+    "portuguese": "Estou em casa."
+  },
+  {
+    "id": 65,
+    "english": "I'm on the way.",
+    "portuguese": "Estou a caminho."
+  },
+  {
+    "id": 66,
+    "english": "I'm running late.",
+    "portuguese": "Estou atrasado(a)."
+  },
+  {
+    "id": 67,
+    "english": "No worries.",
+    "portuguese": "Sem preocupação."
+  },
+  {
+    "id": 68,
+    "english": "Let's go!",
+    "portuguese": "Vamos!"
+  },
+  {
+    "id": 69,
+    "english": "Wait a second.",
+    "portuguese": "Espera um segundo."
+  },
+  {
+    "id": 70,
+    "english": "Come here, please.",
+    "portuguese": "Venha aqui, por favor."
+  },
+  {
+    "id": 71,
+    "english": "Go straight.",
+    "portuguese": "Siga em frente."
+  },
+  {
+    "id": 72,
+    "english": "Turn left.",
+    "portuguese": "Vire à esquerda."
+  },
+  {
+    "id": 73,
+    "english": "Turn right.",
+    "portuguese": "Vire à direita."
+  },
+  {
+    "id": 74,
+    "english": "Stop here.",
+    "portuguese": "Pare aqui."
+  },
+  {
+    "id": 75,
+    "english": "Where can I find ___?",
+    "portuguese": "Onde posso encontrar ___?"
+  },
+  {
+    "id": 76,
+    "english": "Could you help me?",
+    "portuguese": "Você poderia me ajudar?"
+  },
+  {
+    "id": 77,
+    "english": "I agree.",
+    "portuguese": "Eu concordo."
+  },
+  {
+    "id": 78,
+    "english": "I disagree.",
+    "portuguese": "Eu discordo."
+  },
+  {
+    "id": 79,
+    "english": "You're right.",
+    "portuguese": "Você tem razão."
+  },
+  {
+    "id": 80,
+    "english": "Maybe.",
+    "portuguese": "Talvez."
+  },
+  {
+    "id": 81,
+    "english": "It depends.",
+    "portuguese": "Depende."
+  },
+  {
+    "id": 82,
+    "english": "I think so.",
+    "portuguese": "Acho que sim."
+  },
+  {
+    "id": 83,
+    "english": "I don't think so.",
+    "portuguese": "Acho que não."
+  },
+  {
+    "id": 84,
+    "english": "I'm not sure.",
+    "portuguese": "Não tenho certeza."
+  },
+  {
+    "id": 85,
+    "english": "Absolutely!",
+    "portuguese": "Com certeza!"
+  },
+  {
+    "id": 86,
+    "english": "Of course.",
+    "portuguese": "Claro."
+  },
+  {
+    "id": 87,
+    "english": "That's true.",
+    "portuguese": "É verdade."
+  },
+  {
+    "id": 88,
+    "english": "Is that clear?",
+    "portuguese": "Está claro?"
+  },
+  {
+    "id": 89,
+    "english": "Can I ask you a question?",
+    "portuguese": "Posso te fazer uma pergunta?"
+  },
+  {
+    "id": 90,
+    "english": "I have a question.",
+    "portuguese": "Eu tenho uma pergunta."
+  },
+  {
+    "id": 91,
+    "english": "Just a moment.",
+    "portuguese": "Só um momento."
+  },
+  {
+    "id": 92,
+    "english": "Give me a second.",
+    "portuguese": "Me dá um segundo."
+  },
+  {
+    "id": 93,
+    "english": "I'll check.",
+    "portuguese": "Vou verificar."
+  },
+  {
+    "id": 94,
+    "english": "I don't know.",
+    "portuguese": "Eu não sei."
+  },
+  {
+    "id": 95,
+    "english": "I forgot.",
+    "portuguese": "Eu esqueci."
+  },
+  {
+    "id": 96,
+    "english": "No, thanks.",
+    "portuguese": "Não, obrigado(a)."
+  },
+  {
+    "id": 97,
+    "english": "Yes, please.",
+    "portuguese": "Sim, por favor."
+  },
+  {
+    "id": 98,
+    "english": "That's fine for me.",
+    "portuguese": "Assim está bom para mim."
+  },
+  {
+    "id": 99,
+    "english": "What do you think?",
+    "portuguese": "O que você acha?"
+  },
+  {
+    "id": 100,
+    "english": "Sounds good.",
+    "portuguese": "Parece bom."
+  },
+  {
+    "id": 101,
+    "english": "I need to practice.",
+    "portuguese": "Preciso praticar."
+  },
+  {
+    "id": 102,
+    "english": "Can we practice now?",
+    "portuguese": "Podemos praticar agora?"
+  },
+  {
+    "id": 103,
+    "english": "I have time.",
+    "portuguese": "Eu tenho tempo."
+  },
+  {
+    "id": 104,
+    "english": "I don't have time.",
+    "portuguese": "Eu não tenho tempo."
+  },
+  {
+    "id": 105,
+    "english": "I'm learning English.",
+    "portuguese": "Estou aprendendo inglês."
+  },
+  {
+    "id": 106,
+    "english": "I study every day.",
+    "portuguese": "Eu estudo todos os dias."
+  },
+  {
+    "id": 107,
+    "english": "I'm a beginner.",
+    "portuguese": "Sou iniciante."
+  },
+  {
+    "id": 108,
+    "english": "I'm at an A2 level.",
+    "portuguese": "Estou no nível A2."
+  },
+  {
+    "id": 109,
+    "english": "I want to be fluent.",
+    "portuguese": "Quero ser fluente."
+  },
+  {
+    "id": 110,
+    "english": "That's my goal.",
+    "portuguese": "Esse é meu objetivo."
+  },
+  {
+    "id": 111,
+    "english": "Can you correct me?",
+    "portuguese": "Você pode me corrigir?"
+  },
+  {
+    "id": 112,
+    "english": "Please speak English with me.",
+    "portuguese": "Por favor, fale inglês comigo."
+  },
+  {
+    "id": 113,
+    "english": "What is your job?",
+    "portuguese": "Qual é o seu trabalho?"
+  },
+  {
+    "id": 114,
+    "english": "I'm a procurement director.",
+    "portuguese": "Sou diretora de compras."
+  },
+  {
+    "id": 115,
+    "english": "I work from eight to five.",
+    "portuguese": "Trabalho das oito às cinco."
+  },
+  {
+    "id": 116,
+    "english": "I have a lunch break.",
+    "portuguese": "Tenho uma pausa para o almoço."
+  },
+  {
+    "id": 117,
+    "english": "I can use headphones at work.",
+    "portuguese": "Posso usar fones no trabalho."
+  },
+  {
+    "id": 118,
+    "english": "I take the bus.",
+    "portuguese": "Eu pego o autocarro / ônibus."
+  },
+  {
+    "id": 119,
+    "english": "I drive to work.",
+    "portuguese": "Vou de carro ao trabalho."
+  },
+  {
+    "id": 120,
+    "english": "I work from home.",
+    "portuguese": "Trabalho de casa."
+  },
+  {
+    "id": 121,
+    "english": "I'm on a call.",
+    "portuguese": "Estou numa chamada."
+  },
+  {
+    "id": 122,
+    "english": "I'll call you back.",
+    "portuguese": "Eu te retorno a ligação."
+  },
+  {
+    "id": 123,
+    "english": "Can we reschedule?",
+    "portuguese": "Podemos remarcar?"
+  },
+  {
+    "id": 124,
+    "english": "See you soon.",
+    "portuguese": "Até logo."
+  },
+  {
+    "id": 125,
+    "english": "Talk to you later.",
+    "portuguese": "Falo com você mais tarde."
+  },
+  {
+    "id": 126,
+    "english": "Take care.",
+    "portuguese": "Se cuida."
+  },
+  {
+    "id": 127,
+    "english": "Enjoy!",
+    "portuguese": "Aproveite!"
+  },
+  {
+    "id": 128,
+    "english": "That's amazing!",
+    "portuguese": "Que incrível!"
+  },
+  {
+    "id": 129,
+    "english": "That's funny.",
+    "portuguese": "Isso é engraçado."
+  },
+  {
+    "id": 130,
+    "english": "I'm worried.",
+    "portuguese": "Estou preocupada(o)."
+  },
+  {
+    "id": 131,
+    "english": "I'm excited!",
+    "portuguese": "Estou animado(a)!"
+  },
+  {
+    "id": 132,
+    "english": "I'm bored.",
+    "portuguese": "Estou entediado(a)."
+  },
+  {
+    "id": 133,
+    "english": "Don't worry.",
+    "portuguese": "Não se preocupe."
+  },
+  {
+    "id": 134,
+    "english": "Calm down.",
+    "portuguese": "Calma."
+  },
+  {
+    "id": 135,
+    "english": "Take it easy.",
+    "portuguese": "Vai com calma."
+  },
+  {
+    "id": 136,
+    "english": "Hurry up!",
+    "portuguese": "Anda logo!"
+  },
+  {
+    "id": 137,
+    "english": "Hold on.",
+    "portuguese": "Espera."
+  },
+  {
+    "id": 138,
+    "english": "Be careful.",
+    "portuguese": "Tenha cuidado."
+  },
+  {
+    "id": 139,
+    "english": "It makes sense.",
+    "portuguese": "Faz sentido."
+  },
+  {
+    "id": 140,
+    "english": "I don't mind.",
+    "portuguese": "Não me importo."
+  },
+  {
+    "id": 141,
+    "english": "It's not necessary.",
+    "portuguese": "Não é necessário."
+  },
+  {
+    "id": 142,
+    "english": "It's important.",
+    "portuguese": "É importante."
+  },
+  {
+    "id": 143,
+    "english": "It's urgent.",
+    "portuguese": "É urgente."
+  },
+  {
+    "id": 144,
+    "english": "That's enough.",
+    "portuguese": "Já é o suficiente."
+  },
+  {
+    "id": 145,
+    "english": "Just a little.",
+    "portuguese": "Só um pouco."
+  },
+  {
+    "id": 146,
+    "english": "A lot.",
+    "portuguese": "Muito."
+  },
+  {
+    "id": 147,
+    "english": "More.",
+    "portuguese": "Mais."
+  },
+  {
+    "id": 148,
+    "english": "Less.",
+    "portuguese": "Menos."
+  },
+  {
+    "id": 149,
+    "english": "Too much.",
+    "portuguese": "Demais."
+  },
+  {
+    "id": 150,
+    "english": "Too many.",
+    "portuguese": "Muitos(as)."
+  },
+  {
+    "id": 151,
+    "english": "The same.",
+    "portuguese": "O mesmo / a mesma."
+  },
+  {
+    "id": 152,
+    "english": "Different.",
+    "portuguese": "Diferente."
+  },
+  {
+    "id": 153,
+    "english": "Can I have water?",
+    "portuguese": "Posso tomar água?"
+  },
+  {
+    "id": 154,
+    "english": "I'm looking for a pharmacy.",
+    "portuguese": "Estou procurando uma farmácia."
+  },
+  {
+    "id": 155,
+    "english": "I'm looking for a supermarket.",
+    "portuguese": "Estou procurando um supermercado."
+  },
+  {
+    "id": 156,
+    "english": "I need a doctor.",
+    "portuguese": "Eu preciso de um médico."
+  },
+  {
+    "id": 157,
+    "english": "I feel sick.",
+    "portuguese": "Estou me sentindo mal."
+  },
+  {
+    "id": 158,
+    "english": "Call the police!",
+    "portuguese": "Chame a polícia!"
+  },
+  {
+    "id": 159,
+    "english": "Help!",
+    "portuguese": "Socorro!"
+  }
+]

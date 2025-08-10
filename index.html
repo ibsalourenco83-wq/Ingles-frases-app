@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>1,000 English Phrases — Daily Trainer</title>
+<link rel="stylesheet" href="styles.css" />
+
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<meta name="theme-color" content="#0f172a">
+
+</head>
+<body>
+<header>
+  <h1>1,000 English Phrases</h1>
+  <div class="streak">
+    🔥 Streak: <span id="streakCount">0</span> · 🎯 Goal: 
+    <select id="dailyGoal">
+      <option value="10">10</option>
+      <option value="15" selected>15</option>
+      <option value="20">20</option>
+      <option value="30">30</option>
+    </select>
+    <button id="resetDay">New Day</button>
+  </div>
+</header>
+
+<main>
+  <section class="controls">
+    <button class="modeBtn" data-mode="flashcard">Flashcards</button>
+    <button class="modeBtn" data-mode="type">Type & Check</button>
+    <button class="modeBtn" data-mode="mc">Multiple Choice</button>
+    <button class="modeBtn" data-mode="listen">Listen & Shadow</button>
+    <button id="importCsvBtn">Import CSV</button>
+    <input type="file" id="csvFileInput" accept=".csv" style="display:none" />
+  </section>
+
+  <section id="trainer" class="trainer hidden">
+    <div id="progress"></div>
+    <div id="card">
+      <div id="front"></div>
+      <div id="back" class="hidden"></div>
+    </div>
+
+    <div id="typeArea" class="hidden">
+      <input id="typeInput" placeholder="Type the translation here..." />
+      <button id="checkBtn">Check</button>
+      <div id="typeFeedback"></div>
+    </div>
+
+    <div id="mcArea" class="hidden">
+      <div id="mcOptions"></div>
+      <div id="mcFeedback"></div>
+    </div>
+
+    <div id="listenArea" class="hidden">
+      <button id="speakBtn">▶️ Play</button>
+      <button id="shadowBtn">⏱️ 5s Shadow</button>
+      <div id="listenTip">Tip: repeat right after the audio ends.</div>
+    </div>
+
+    <div class="actions">
+      <button id="showBtn">Show / Next</button>
+      <button id="againBtn">Again</button>
+      <button id="goodBtn">Good</button>
+      <button id="easyBtn">Easy</button>
+    </div>
+  </section>
+
+  <section id="summary" class="hidden"></section>
+</main>
+
+<footer>
+  <small>Local app — works offline. Your progress is saved in this browser only.</small>
+</footer>
+
+<script>
+// Dataset injected from phrases.json at first load; fallback to baked-in sample.
+</script>
+<script src="app.js"></script>
+
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('./service-worker.js').catch(console.error);
+  });
+}
+</script>
+
+</body>
+</html>
